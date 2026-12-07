@@ -7,7 +7,7 @@
  * NOTE: Once committed to main, treat this class as LOCKED.
  * If you need a new field, message the team first.
  */
-package model;
+package models;
 public class Department {
 
     private String name;

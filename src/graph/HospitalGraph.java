@@ -1,6 +1,6 @@
 package graph;
 
-import model.Department;
+import models.Department;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Collections;
