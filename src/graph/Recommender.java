@@ -42,6 +42,7 @@ import java.util.List;
  *   Winner: Radiology.
  * ----------------------------------------------------------------------
  */
+package graph;
 public class Recommender {
 
     public static final int PRIORITY_MOST_URGENT = 1;
