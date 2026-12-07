@@ -1,3 +1,6 @@
+package graph;
+
+import model.Department;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -42,7 +45,7 @@ import java.util.List;
  *   Winner: Radiology.
  * ----------------------------------------------------------------------
  */
-package graph;
+
 public class Recommender {
 
     public static final int PRIORITY_MOST_URGENT = 1;
