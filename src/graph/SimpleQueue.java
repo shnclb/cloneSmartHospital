@@ -7,6 +7,7 @@ import java.util.NoSuchElementException;
  *
  * Swap this for Person B's RoutineQueue later if theirs is generic.
  */
+package graph;
 public class SimpleQueue<T> {
 
     private static class Node<T> {
