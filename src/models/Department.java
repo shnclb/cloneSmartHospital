@@ -18,7 +18,7 @@ public class Department {
     // !! -- Constructors
 
     public Department(String name, String specialty, int capacity) {
-        this(name, specialty, capacity, 0)
+        this(name, specialty, capacity, 0);
     }
 
     public Department(String name, String specialty, int capacity, int currentLoad) {
@@ -34,7 +34,7 @@ public class Department {
 
         this.name = name.trim();
         this.specialty = specialty;
-        this.capacity = capacity.
+        this.capacity = capacity;
         this.currentLoad = currentLoad;
     }
 
@@ -88,13 +88,13 @@ public class Department {
 
     public double getLoadRatio() {
         if (capacity == 0) {
-            return 1.0
+            return 1.0;
         }
         return (double) currentLoad/ capacity;
     }
 
     public boolean matchesSpecialty(String neededSpecialty) {
-        return specialty !== null && neededSpecialty != null
+         return specialty != null && neededSpecialty != null
             && specialty.equalsIgnoreCase(neededSpecialty.trim());
     }
 
