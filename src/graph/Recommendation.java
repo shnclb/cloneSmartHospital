@@ -8,6 +8,7 @@ import java.util.List;
  *
  * ACADEMIC SIMULATION ONLY - not a medical decision tool.
  */
+package graph;
 public class Recommendation {
 
     private final boolean found;
