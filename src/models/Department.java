@@ -1,3 +1,13 @@
+/**
+ * Department.java
+ * Represents one hospital department (a node in the HospitalGraph).
+ *
+ * ACADEMIC SIMULATION ONLY - not a medical decision tool.
+ *
+ * NOTE: Once committed to main, treat this class as LOCKED.
+ * If you need a new field, message the team first.
+ */
+
 public class Department {
 
     private String name;
