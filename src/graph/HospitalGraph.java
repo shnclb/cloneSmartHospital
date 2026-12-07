@@ -21,6 +21,7 @@ import java.util.Set;
  *
  * ACADEMIC SIMULATION ONLY - not a medical decision tool.
  */
+package graph;
 public class HospitalGraph {
 
     // key (lowercase name) -> Department
