@@ -1,3 +1,6 @@
+package graph;
+
+import model.Department;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Collections;
@@ -21,7 +24,7 @@ import java.util.Set;
  *
  * ACADEMIC SIMULATION ONLY - not a medical decision tool.
  */
-package graph;
+
 public class HospitalGraph {
 
     // key (lowercase name) -> Department
