@@ -38,7 +38,7 @@ public final class Main {
     }
 
     private enum Section {
-        PATIENT_VISITS("Patient visits", Action.REGISTER, Action.READMIT, Action.DISCHARGE, Action.HISTORY),
+        PATIENT_VISITS("Patient visits Hi testing.", Action.REGISTER, Action.READMIT, Action.DISCHARGE, Action.HISTORY),
         TRIAGE_AND_LINES("Triage & waiting lines", Action.TRIAGE, Action.CALL_NEXT, Action.WAITING_LINES,
             Action.PRIORITY_PREVIEW),
         ROUTING("Department routing", Action.ROUTE, Action.GRAPH, Action.RECOMMEND),
